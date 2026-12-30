@@ -7,10 +7,10 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>Heist Club · Skyline Gaming</title>
     <meta name="description" content="Heist Club — PixiJS client for the dhm1 test RGS." />
-    <script type="module" crossorigin src="./assets/index-C_ZOcNh7.js"></script>
+    <script type="module" crossorigin src="./assets/index-DoQlBMQt.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/pixi-DUb0iNH2.js">
     <link rel="modulepreload" crossorigin href="./assets/validate-CAjCoRe7.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-7rs793S_.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-1fKJhkuH.css">
   </head>
   <body>
       <div id="loading" class="decoding" role="status" aria-label="Loading Heist Club">
@@ -28,18 +28,23 @@
  </div><img class="loading-brand" src="./assets/skyline-Dmss24Om.png" alt="Skyline Gaming">
  </div><span id="loadingText" hidden>Loading artwork…</span></div>
     <main class="game-shell" inert>
-      <header class="topbar"><a class="studio" href="./" aria-label="Restart demo"><span class="studio-mark">S</span> SKYLINE <span class="muted">GAMING</span></a><span id="mode" class="mode">Loading…</span><button id="auto" class="mode" aria-pressed="false" disabled>AUTO</button><button id="info" class="icon-button" aria-label="Rules and payouts">i</button></header>
+      <header class="topbar"><a class="studio" href="./" aria-label="Restart demo"><span class="studio-mark">S</span> SKYLINE <span class="muted">GAMING</span></a><span id="mode" class="mode">Loading…</span></header>
       <div id="stage" class="stage" role="img" aria-label="5 × 5 game board"></div>
       <section class="game-bottom">
         <div id="status" class="status" aria-live="polite">WELCOME TO HEIST CLUB</div>
         <div class="controls">
           <button id="buy" class="buy-button"><span>FREE SPINS</span><strong>BONUS</strong><small>from 100× bet</small></button>
+          <button id="info" class="menu"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6H28M4 16H28M4 26H28"/></svg></button>
           <div class="meter"><label>BALANCE</label><strong id="balance">—</strong></div>
-          <div class="bet-control"><label for="bet">BET</label><select id="bet" aria-label="Bet"></select></div>
           <div class="meter win-meter"><label>WIN</label><strong id="win">0.00 FUN</strong></div>
-          <button id="spin" class="spin" aria-label="Spin reels" disabled><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M49 22A20 20 0 1 0 51 39"/><path d="M49 7v16H33"/></svg></button>
-          <button id="turbo" class="icon-button turbo" aria-label="Turbo spin" aria-pressed="false">ϟ</button>
-          <button id="sound" class="icon-button" aria-label="Turn sound on" aria-pressed="false">♪</button>
+          <div class="bet-control"><label for="bet">BET</label><select id="bet" aria-label="Bet"></select></div>
+          <div class="steps"><button id="bet-up" disabled>+</button><button id="bet-down" disabled>−</button></div>
+          <button id="spin" class="spin" aria-label="Spin reels" disabled><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M7 30A25 25 0 0 1 54 20M57 34A25 25 0 0 1 10 44"/><path class="heads" d="M60 10L59 28L42 20Z M4 54L5 36L22 44Z"/></svg></button>
+          <div class="quick">
+            <button id="auto" aria-pressed="false" disabled>AUTO</button>
+            <button id="turbo" aria-label="Turbo spin" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 1L4 14H11L9 23L21 9H14Z"/></svg></button>
+          </div>
+          <button id="sound" aria-label="Turn sound on" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11H9L16 5V27L9 21H3Z"/><path class="waves" d="M20 11Q25 16 20 21M24 7Q33 16 24 25"/><path class="mute" d="M20 12L29 21M29 12L20 21"/></svg></button>
         </div>
         <footer><span>HEIST CLUB <b>·</b> <span id="demo"></span></span><span id="round">5 × 5</span><span>SKYLINE GAMING</span></footer>
       </section>
