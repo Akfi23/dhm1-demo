@@ -7,10 +7,10 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>Heist Club · Skyline Gaming</title>
     <meta name="description" content="Heist Club — PixiJS client for the dhm1 test RGS." />
-    <script type="module" crossorigin src="./assets/index-fT4xlx5g.js"></script>
+    <script type="module" crossorigin src="./assets/index-CMxcu4sC.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/pixi-C3U5QH6h.js">
-    <link rel="modulepreload" crossorigin href="./assets/validate-CAjCoRe7.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-C2R7UVzW.css">
+    <link rel="modulepreload" crossorigin href="./assets/validate-BJDoYUis.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BYlQNARe.css">
   </head>
   <body>
       <div id="loading" class="decoding" role="status" aria-label="Loading Heist Club">
@@ -34,20 +34,25 @@
         <div id="status" class="status" aria-live="polite">WELCOME TO HEIST CLUB</div>
         <div class="controls">
           <button id="buy" class="buy-button"><span>FREE SPINS</span><strong>BONUS</strong><small>from 100× bet</small></button>
-          <button id="info" class="menu"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6H28M4 16H28M4 26H28"/></svg></button>
+          <button id="menu" aria-expanded="false" aria-controls="settings" class="menu"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6H28M4 16H28M4 26H28"/></svg></button>
           <div class="meter"><label>BALANCE</label><strong id="balance">—</strong></div>
           <div class="meter win-meter"><label>WIN</label><strong id="win">0.00 FUN</strong></div>
-          <div class="bet-control"><label for="bet">BET</label><select id="bet" aria-label="Bet"></select></div>
+          <div class="bet-control"><label for="stake">BET</label><button id="stake" aria-expanded="false" aria-controls="stakes" aria-haspopup="listbox" disabled><span></span><svg viewBox="0 0 16 12" aria-hidden="true"><path d="M1 10 8 2l7 8Z"/></svg></button><select id="bet" tabindex="-1" aria-hidden="true" aria-label="Bet"></select></div>
           <div class="steps"><button id="bet-up" disabled>+</button><button id="bet-down" disabled>−</button></div>
           <button id="spin" class="spin" aria-label="Spin reels" disabled><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M7 30A25 25 0 0 1 54 20M57 34A25 25 0 0 1 10 44"/><path class="heads" d="M60 10L59 28L42 20Z M4 54L5 36L22 44Z"/></svg></button>
           <div class="quick">
-            <button id="auto" aria-pressed="false" disabled>AUTO</button>
+            <button id="auto" aria-pressed="false" disabled><svg viewBox="0 0 40 40" aria-hidden="true"><g class="cycle"><path d="M5 19A15 15 0 0 1 31 10M35 21A15 15 0 0 1 9 30" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M34 4v11l-11-1ZM6 36V25l11 1ZM16 13l11 7-11 7Z"/></g><path class="pause" d="M12 10h6v20h-6zm10 0h6v20h-6z"/></svg></button>
             <button id="turbo" aria-label="Turbo spin" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 1L4 14H11L9 23L21 9H14Z"/></svg></button>
           </div>
-          <button id="sound" aria-label="Turn sound on" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 11H9L16 5V27L9 21H3Z"/><path class="waves" d="M20 11Q25 16 20 21M24 7Q33 16 24 25"/><path class="mute" d="M20 12L29 21M29 12L20 21"/></svg></button>
         </div>
         <footer><span>HEIST CLUB <b>·</b> <span id="demo"></span></span><span id="round">5 × 5</span><span>SKYLINE GAMING</span></footer>
       </section>
+      <div id="stakes" class="popup" role="listbox" hidden></div>
+      <div id="settings" class="popup" role="group" hidden>
+        <button id="sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6m3-9q6 6 0 12"/></svg><span></span><i></i></button>
+        <button id="music" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M8 17V6l12-3v12M8 10l12-3"/><ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg><span></span><i></i></button>
+        <button id="info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.5"/></svg><span></span><b>›</b></button>
+      </div>
     </main>
     <dialog id="modal"><button id="close-modal" class="close-modal" aria-label="Close">×</button><div id="modal-body"></div></dialog>
   </body>

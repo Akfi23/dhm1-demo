@@ -47,5 +47,8 @@
   "retry": "Coba lagi",
   "replay": "REKAMAN RGS",
   "test": "UJI RGS",
-  "demo": "DEMO"
+  "demo": "DEMO",
+  "menu": "Menu",
+  "sound": "Suara",
+  "music": "Musik"
 }

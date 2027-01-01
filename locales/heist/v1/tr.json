@@ -47,5 +47,8 @@
   "retry": "Tekrar dene",
   "replay": "RGS TEKRARI",
   "test": "RGS TESTİ",
-  "demo": "DEMO"
+  "demo": "DEMO",
+  "menu": "Menü",
+  "sound": "Ses",
+  "music": "Müzik"
 }

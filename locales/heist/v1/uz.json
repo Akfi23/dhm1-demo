@@ -47,5 +47,8 @@
   "retry": "Qayta yuklash",
   "replay": "RGS YOZUVI",
   "test": "RGS SINOVI",
-  "demo": "DEMO"
+  "demo": "DEMO",
+  "menu": "Menyu",
+  "sound": "Ovoz",
+  "music": "Musiqa"
 }

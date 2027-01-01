@@ -47,5 +47,8 @@
   "retry": "Réessayer",
   "replay": "RELECTURE RGS",
   "test": "TEST RGS",
-  "demo": "DÉMO"
+  "demo": "DÉMO",
+  "menu": "Menu",
+  "sound": "Son",
+  "music": "Musique"
 }

@@ -47,5 +47,8 @@
   "retry": "Ponów",
   "replay": "POWTÓRKA RGS",
   "test": "TEST RGS",
-  "demo": "DEMO"
+  "demo": "DEMO",
+  "menu": "Menu",
+  "sound": "Dźwięk",
+  "music": "Muzyka"
 }
