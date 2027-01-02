@@ -7,10 +7,10 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>Heist Club · Skyline Gaming</title>
     <meta name="description" content="Heist Club — PixiJS client for the dhm1 test RGS." />
-    <script type="module" crossorigin src="./assets/index-BtOK3_pq.js"></script>
+    <script type="module" crossorigin src="./assets/index-8-h5bdFR.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/pixi-6LgKJI9g.js">
-    <link rel="modulepreload" crossorigin href="./assets/validate-BJDoYUis.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BJKlxGsQ.css">
+    <link rel="modulepreload" crossorigin href="./assets/validate-CjVee0qN.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-JDYJvFWG.css">
   </head>
   <body>
       <div id="loading" class="decoding" role="status" aria-label="Loading Heist Club">
@@ -55,5 +55,14 @@
       </div>
     </main>
     <dialog id="modal"><button id="close-modal" class="close-modal" aria-label="Close">×</button><div id="modal-body"></div></dialog>
+    <dialog id="connection" role="alertdialog" aria-labelledby="connection-title" aria-describedby="connection-detail" tabindex="-1">
+      <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4" aria-hidden="true">
+        <path d="M5 16Q24 0 43 16M11 24Q24 13 37 24M18 32Q24 27 30 32"/><circle cx="24" cy="39" r="2"/>
+      </svg>
+      <h1 id="connection-title"></h1>
+      <p id="connection-detail" role="status"></p>
+      <small id="connection-attempt"></small>
+      <button id="reload" class="modal-action" hidden></button>
+    </dialog>
   </body>
 </html>

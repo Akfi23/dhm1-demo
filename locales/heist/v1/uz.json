@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menyu",
   "sound": "Ovoz",
-  "music": "Musiqa"
+  "music": "Musiqa",
+  "lost": "Aloqa uzildi",
+  "retryIn": "{s} soniyadan keyin qayta ulanamiz",
+  "connecting": "Ulanmoqda…",
+  "attempt": "Urinish {n} / 3",
+  "offline": "Ulanib bo‘lmadi. Internetni tekshiring va sahifani yangilang.",
+  "reload": "Sahifani yangilash",
+  "connected": "Aloqa tiklandi",
+  "newBoard": "Server yangi maydon yubordi.",
+  "uncertain": "Raund tasdiqlanmadi. Tikish takrorlanmadi.",
+  "bonusMissing": "Faol bonus tiklanmadi. Sahifani yangilang yoki yordam xizmatiga murojaat qiling."
 }

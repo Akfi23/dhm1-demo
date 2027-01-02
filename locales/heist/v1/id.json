@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menu",
   "sound": "Suara",
-  "music": "Musik"
+  "music": "Musik",
+  "lost": "Koneksi terputus",
+  "retryIn": "Menghubungkan kembali dalam {s} dtk",
+  "connecting": "Menghubungkan…",
+  "attempt": "Percobaan {n} dari 3",
+  "offline": "Gagal terhubung. Periksa internet dan muat ulang halaman.",
+  "reload": "Muat ulang halaman",
+  "connected": "Terhubung kembali",
+  "newBoard": "Server mengirim papan baru.",
+  "uncertain": "Putaran belum dikonfirmasi. Taruhan tidak diulang.",
+  "bonusMissing": "Bonus aktif tidak kembali. Muat ulang atau hubungi dukungan."
 }

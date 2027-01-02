@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menu",
   "sound": "Som",
-  "music": "Música"
+  "music": "Música",
+  "lost": "Conexão perdida",
+  "retryIn": "Reconectando em {s} s",
+  "connecting": "Conectando…",
+  "attempt": "Tentativa {n} de 3",
+  "offline": "Sem conexão. Verifique a internet e recarregue a página.",
+  "reload": "Recarregar página",
+  "connected": "Conexão restaurada",
+  "newBoard": "O servidor enviou uma nova grade.",
+  "uncertain": "Rodada não confirmada. A aposta não foi repetida.",
+  "bonusMissing": "Bônus ativo não recuperado. Recarregue ou contate o suporte."
 }

@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menu",
   "sound": "Dźwięk",
-  "music": "Muzyka"
+  "music": "Muzyka",
+  "lost": "Utracono połączenie",
+  "retryIn": "Ponowne połączenie za {s} s",
+  "connecting": "Łączenie…",
+  "attempt": "Próba {n} z 3",
+  "offline": "Brak połączenia. Sprawdź internet i odśwież stronę.",
+  "reload": "Odśwież stronę",
+  "connected": "Połączono ponownie",
+  "newBoard": "Serwer wysłał nową planszę.",
+  "uncertain": "Runda niepotwierdzona. Zakład nie został powtórzony.",
+  "bonusMissing": "Brak aktywnego bonusu. Odśwież stronę lub skontaktuj się z pomocą."
 }

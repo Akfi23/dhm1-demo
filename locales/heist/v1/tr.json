@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menü",
   "sound": "Ses",
-  "music": "Müzik"
+  "music": "Müzik",
+  "lost": "Bağlantı kesildi",
+  "retryIn": "{s} sn sonra tekrar bağlanılacak",
+  "connecting": "Bağlanıyor…",
+  "attempt": "Deneme {n} / 3",
+  "offline": "Bağlanılamadı. İnterneti kontrol edip sayfayı yenileyin.",
+  "reload": "Sayfayı yenile",
+  "connected": "Bağlantı yeniden kuruldu",
+  "newBoard": "Sunucu yeni bir oyun alanı gönderdi.",
+  "uncertain": "Tur onaylanmadı. Bahis tekrarlanmadı.",
+  "bonusMissing": "Aktif bonus geri yüklenmedi. Sayfayı yenileyin veya desteğe ulaşın."
 }

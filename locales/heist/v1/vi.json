@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menu",
   "sound": "Âm thanh",
-  "music": "Nhạc"
+  "music": "Nhạc",
+  "lost": "Mất kết nối",
+  "retryIn": "Kết nối lại sau {s} giây",
+  "connecting": "Đang kết nối…",
+  "attempt": "Lần {n} / 3",
+  "offline": "Không thể kết nối. Kiểm tra mạng và tải lại trang.",
+  "reload": "Tải lại trang",
+  "connected": "Đã kết nối lại",
+  "newBoard": "Máy chủ đã gửi bảng mới.",
+  "uncertain": "Vòng chưa được xác nhận. Không đặt cược lại.",
+  "bonusMissing": "Chưa khôi phục thưởng. Tải lại hoặc liên hệ hỗ trợ."
 }

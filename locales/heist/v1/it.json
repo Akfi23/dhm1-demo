@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menu",
   "sound": "Audio",
-  "music": "Musica"
+  "music": "Musica",
+  "lost": "Connessione persa",
+  "retryIn": "Riconnessione tra {s} s",
+  "connecting": "Connessione…",
+  "attempt": "Tentativo {n} di 3",
+  "offline": "Connessione non riuscita. Controlla la rete e ricarica la pagina.",
+  "reload": "Ricarica pagina",
+  "connected": "Connessione ripristinata",
+  "newBoard": "Il server ha inviato una nuova griglia.",
+  "uncertain": "Turno non confermato. Puntata non ripetuta.",
+  "bonusMissing": "Bonus attivo non ripristinato. Ricarica o contatta il supporto."
 }

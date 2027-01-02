@@ -50,5 +50,15 @@
   "demo": "DEMO",
   "menu": "Menü",
   "sound": "Ton",
-  "music": "Musik"
+  "music": "Musik",
+  "lost": "Verbindung verloren",
+  "retryIn": "Neuer Versuch in {s} s",
+  "connecting": "Verbindung wird hergestellt…",
+  "attempt": "Versuch {n} von 3",
+  "offline": "Verbindung fehlgeschlagen. Internet prüfen und Seite neu laden.",
+  "reload": "Seite neu laden",
+  "connected": "Wieder verbunden",
+  "newBoard": "Der Server hat ein neues Spielfeld gesendet.",
+  "uncertain": "Letzte Runde nicht bestätigt. Kein erneuter Einsatz.",
+  "bonusMissing": "Aktiver Bonus fehlt. Seite neu laden oder Support kontaktieren."
 }
