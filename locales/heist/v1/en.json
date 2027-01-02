@@ -60,5 +60,7 @@
   "connected": "Reconnected",
   "newBoard": "The server sent a new board.",
   "uncertain": "The server did not confirm the last round. Your bet was not sent again.",
-  "bonusMissing": "The active bonus was not returned. Reload the page or contact support."
+  "bonusMissing": "The active bonus was not returned. Reload the page or contact support.",
+  "bonusTotal": "Total bonus win",
+  "continue": "Continue"
 }

@@ -60,5 +60,7 @@
   "connected": "Connexion rétablie",
   "newBoard": "Le serveur a envoyé une nouvelle grille.",
   "uncertain": "Tour non confirmé. La mise n’a pas été renvoyée.",
-  "bonusMissing": "Bonus actif introuvable. Rechargez la page ou contactez l’assistance."
+  "bonusMissing": "Bonus actif introuvable. Rechargez la page ou contactez l’assistance.",
+  "bonusTotal": "Gain total du bonus",
+  "continue": "Continuer"
 }

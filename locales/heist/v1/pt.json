@@ -60,5 +60,7 @@
   "connected": "Conexão restaurada",
   "newBoard": "O servidor enviou uma nova grade.",
   "uncertain": "Rodada não confirmada. A aposta não foi repetida.",
-  "bonusMissing": "Bônus ativo não recuperado. Recarregue ou contate o suporte."
+  "bonusMissing": "Bônus ativo não recuperado. Recarregue ou contate o suporte.",
+  "bonusTotal": "Prêmio total do bônus",
+  "continue": "Continuar"
 }

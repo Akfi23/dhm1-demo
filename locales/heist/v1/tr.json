@@ -60,5 +60,7 @@
   "connected": "Bağlantı yeniden kuruldu",
   "newBoard": "Sunucu yeni bir oyun alanı gönderdi.",
   "uncertain": "Tur onaylanmadı. Bahis tekrarlanmadı.",
-  "bonusMissing": "Aktif bonus geri yüklenmedi. Sayfayı yenileyin veya desteğe ulaşın."
+  "bonusMissing": "Aktif bonus geri yüklenmedi. Sayfayı yenileyin veya desteğe ulaşın.",
+  "bonusTotal": "Toplam bonus kazancı",
+  "continue": "Devam"
 }

@@ -60,5 +60,7 @@
   "connected": "Đã kết nối lại",
   "newBoard": "Máy chủ đã gửi bảng mới.",
   "uncertain": "Vòng chưa được xác nhận. Không đặt cược lại.",
-  "bonusMissing": "Chưa khôi phục thưởng. Tải lại hoặc liên hệ hỗ trợ."
+  "bonusMissing": "Chưa khôi phục thưởng. Tải lại hoặc liên hệ hỗ trợ.",
+  "bonusTotal": "Tổng tiền thắng thưởng",
+  "continue": "Tiếp tục"
 }

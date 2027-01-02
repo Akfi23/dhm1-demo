@@ -60,5 +60,7 @@
   "connected": "Terhubung kembali",
   "newBoard": "Server mengirim papan baru.",
   "uncertain": "Putaran belum dikonfirmasi. Taruhan tidak diulang.",
-  "bonusMissing": "Bonus aktif tidak kembali. Muat ulang atau hubungi dukungan."
+  "bonusMissing": "Bonus aktif tidak kembali. Muat ulang atau hubungi dukungan.",
+  "bonusTotal": "Total kemenangan bonus",
+  "continue": "Lanjutkan"
 }

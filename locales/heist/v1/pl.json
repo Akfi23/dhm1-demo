@@ -60,5 +60,7 @@
   "connected": "Połączono ponownie",
   "newBoard": "Serwer wysłał nową planszę.",
   "uncertain": "Runda niepotwierdzona. Zakład nie został powtórzony.",
-  "bonusMissing": "Brak aktywnego bonusu. Odśwież stronę lub skontaktuj się z pomocą."
+  "bonusMissing": "Brak aktywnego bonusu. Odśwież stronę lub skontaktuj się z pomocą.",
+  "bonusTotal": "Łączna wygrana bonusowa",
+  "continue": "Dalej"
 }

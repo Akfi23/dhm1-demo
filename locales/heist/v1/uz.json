@@ -60,5 +60,7 @@
   "connected": "Aloqa tiklandi",
   "newBoard": "Server yangi maydon yubordi.",
   "uncertain": "Raund tasdiqlanmadi. Tikish takrorlanmadi.",
-  "bonusMissing": "Faol bonus tiklanmadi. Sahifani yangilang yoki yordam xizmatiga murojaat qiling."
+  "bonusMissing": "Faol bonus tiklanmadi. Sahifani yangilang yoki yordam xizmatiga murojaat qiling.",
+  "bonusTotal": "Jami bonus yutug‘i",
+  "continue": "Davom etish"
 }

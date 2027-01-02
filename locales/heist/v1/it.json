@@ -60,5 +60,7 @@
   "connected": "Connessione ripristinata",
   "newBoard": "Il server ha inviato una nuova griglia.",
   "uncertain": "Turno non confermato. Puntata non ripetuta.",
-  "bonusMissing": "Bonus attivo non ripristinato. Ricarica o contatta il supporto."
+  "bonusMissing": "Bonus attivo non ripristinato. Ricarica o contatta il supporto.",
+  "bonusTotal": "Vincita bonus totale",
+  "continue": "Continua"
 }

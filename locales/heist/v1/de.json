@@ -60,5 +60,7 @@
   "connected": "Wieder verbunden",
   "newBoard": "Der Server hat ein neues Spielfeld gesendet.",
   "uncertain": "Letzte Runde nicht bestätigt. Kein erneuter Einsatz.",
-  "bonusMissing": "Aktiver Bonus fehlt. Seite neu laden oder Support kontaktieren."
+  "bonusMissing": "Aktiver Bonus fehlt. Seite neu laden oder Support kontaktieren.",
+  "bonusTotal": "Bonusgewinn gesamt",
+  "continue": "Weiter"
 }

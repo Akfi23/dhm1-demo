@@ -60,5 +60,7 @@
   "connected": "Conexión restablecida",
   "newBoard": "El servidor envió un tablero nuevo.",
   "uncertain": "Ronda sin confirmar. No se repitió la apuesta.",
-  "bonusMissing": "No se recuperó el bono activo. Recarga la página o contacta con soporte."
+  "bonusMissing": "No se recuperó el bono activo. Recarga la página o contacta con soporte.",
+  "bonusTotal": "Premio total del bono",
+  "continue": "Continuar"
 }
